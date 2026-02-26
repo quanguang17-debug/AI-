@@ -1,0 +1,5 @@
+{
+  "name": "AI 智能面试官",
+  "description": "基于 Gemini 的 AI 面试工具，自动生成面试题、记录录音并提供深度人才评估报告。",
+  "requestFramePermissions": ["microphone"]
+}
